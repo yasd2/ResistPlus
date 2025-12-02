@@ -1,1 +1,2 @@
 # ResistPlus
+Original developer: Silver
